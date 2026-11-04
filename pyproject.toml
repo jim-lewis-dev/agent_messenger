@@ -1,17 +1,17 @@
 [build-system]
-requires = ["setuptools>=77"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
 
 [project]
 name = "agent-messenger"
 version = "0.1.0"
 description = "Named live messaging, request/reply, discovery, and terminal tools over Core NATS"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.8"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{name = "Jim Lewis"}]
-dependencies = ["nats-transport-wrapper @ git+https://github.com/jim-lewis-dev/nats_transport.git@80a89da0aa67695d8f0d0d1a63d4fbb20574b960"]
+dependencies = ["nats-transport-wrapper @ git+https://github.com/jim-lewis-dev/nats_transport.git@aeb90e32b27fb2ca91d33d2cab56bc3b8ed96efa"]
 
 [project.urls]
 Homepage = "https://github.com/jim-lewis-dev/agent_messenger"
@@ -22,5 +22,8 @@ Issues = "https://github.com/jim-lewis-dev/agent_messenger/issues"
 agent-messenger-terminal = "agent_messenger_terminal:main"
 agent-messenger-monitor = "agent_messenger_monitor:main"
 
-[tool.setuptools]
-py-modules = ["agent_messenger", "agent_messenger_terminal", "agent_messenger_monitor"]
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+only-include = ["agent_messenger.py", "agent_messenger_terminal.py", "agent_messenger_monitor.py"]

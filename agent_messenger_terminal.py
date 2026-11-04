@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Full-screen interactive terminal for Agent Messenger."""
 
+from __future__ import annotations
+
 import argparse
 from contextlib import suppress
 import curses

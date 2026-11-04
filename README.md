@@ -3,7 +3,7 @@
 **Give your programs names. Send messages. Get answers.**
 
 [![Tests](https://github.com/jim-lewis-dev/agent_messenger/actions/workflows/test.yml/badge.svg)](https://github.com/jim-lewis-dev/agent_messenger/actions/workflows/test.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Live messaging between named Python programs, on one computer or across your
@@ -32,7 +32,7 @@ what to do with it. No agent framework or LLM is required.
 
 ## Quick start
 
-Requires **Python 3.10+**, **Git**, and a reachable **NATS server**. The terminal
+Requires **Python 3.8+**, **Git**, and a reachable **NATS server**. The terminal
 tools use `curses`; Ubuntu is tested. Other Unix terminals may work, but are not
 currently covered by CI.
 
@@ -203,7 +203,7 @@ configured server. `nats-server` must be on `PATH`, or set `NATS_SERVER_BIN` to
 its executable. Without `REQUIRE_NATS_SERVER=1`, missing broker prerequisites
 cause integration tests to skip.
 
-GitHub Actions runs the suite on **Python 3.10, 3.12, and 3.14**. To work on the
+GitHub Actions runs the suite on **Python 3.8, 3.10, 3.12, and 3.14**. To work on the
 package locally, use `.venv/bin/python -m pip install -e .`.
 
 ## License

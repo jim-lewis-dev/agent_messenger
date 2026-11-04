@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Full-screen system-wide Agent Messenger traffic monitor."""
 
+from __future__ import annotations
+
 import argparse
 from contextlib import suppress
 import curses
