@@ -11,7 +11,7 @@ requires-python = ">=3.8"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{name = "Jim Lewis"}]
-dependencies = ["nats-transport-wrapper @ git+https://github.com/jim-lewis-dev/nats_transport.git@aeb90e32b27fb2ca91d33d2cab56bc3b8ed96efa"]
+dependencies = ["nats-transport-wrapper @ git+https://github.com/jim-lewis-dev/nats_transport.git@879df344fceb117b09a79c14fcacb1860fc0e2bd"]
 
 [project.urls]
 Homepage = "https://github.com/jim-lewis-dev/agent_messenger"
